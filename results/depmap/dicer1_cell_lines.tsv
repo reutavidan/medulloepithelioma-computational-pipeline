@@ -1,0 +1,87 @@
+ModelID	CellLineName	OncotreeLineage	OncotreePrimaryDisease	ProteinChange	MutClass	VepImpact
+ACH-000879	MFE-296	Uterus	Endometrial Carcinoma	p.R1895Ter	truncating	HIGH
+ACH-001067	F5	CNS/Brain	Meningothelial Tumor	p.S1158AfsTer34	truncating	HIGH
+ACH-000996	HEC-251	Uterus	Endometrial Carcinoma		truncating	HIGH
+ACH-002526	SNU-1327	Lung	Non-Small Cell Lung Cancer	p.T374LfsTer4	truncating	HIGH
+ACH-000683	SNU-503	Bowel	Colorectal Adenocarcinoma	p.E1828GfsTer32	truncating	HIGH
+ACH-000978	EN	Uterus	Endometrial Carcinoma	p.E1670Ter	truncating	HIGH
+ACH-000992	BICR 18	Head and Neck	Head and Neck Squamous Cell Carcinoma	p.M1?	truncating	HIGH
+ACH-000966	IGROV1	Ovary/Fallopian Tube	Ovarian Epithelial Tumor	p.C1535WfsTer3	truncating	HIGH
+ACH-000860	NCI-H358	Lung	Non-Small Cell Lung Cancer	p.E1420Ter	truncating	HIGH
+ACH-002407	CCLF_MELM_0005_T	Skin	Melanoma	p.Q1228Ter	truncating	HIGH
+ACH-000786	Daudi	Lymphoid	Mature B-Cell Neoplasms	p.E1159Ter	truncating	HIGH
+ACH-000869	NCI-H1568	Lung	Non-Small Cell Lung Cancer	p.R1139Ter	truncating	HIGH
+ACH-000951	NCI-H2342	Lung	Non-Small Cell Lung Cancer	p.E1117Ter	truncating	HIGH
+ACH-001521	HKA-1	Skin	Cutaneous Squamous Cell Carcinoma		truncating	HIGH
+ACH-000828	ZR-75-30	Breast	Invasive Breast Carcinoma	p.W316SfsTer15	truncating	HIGH
+ACH-002222	CTV-1	Lymphoid	T-Lymphoblastic Leukemia/Lymphoma	p.N161MfsTer22	truncating	HIGH
+ACH-000999	SNU-1040	Bowel	Colorectal Adenocarcinoma	p.R95GfsTer33	truncating	HIGH
+ACH-001400	SW 954	Vulva/Vagina	Squamous Cell Carcinoma of the Vulva/Vagina	p.Q1702E	RNase_IIIb_other	MODERATE
+ACH-000981	DND-41	Lymphoid	T-Lymphoblastic Leukemia/Lymphoma	p.D1713G	RNase_IIIb_other	MODERATE
+ACH-000397	TEN	Uterus	Endometrial Carcinoma	p.M1821K	RNase_IIIb_other	MODERATE
+ACH-000921	NCI-H157-DM	Lung	Non-Small Cell Lung Cancer	p.R1736L	RNase_IIIb_other	MODERATE
+ACH-001786	SNU-1544	Bowel	Colorectal Adenocarcinoma	p.V1740A	RNase_IIIb_other	MODERATE
+ACH-000210	CADO-ES1	Bone	Ewing Sarcoma	p.Q1832R	RNase_IIIb_other	MODERATE
+ACH-000870	NCI-H1930	Lung	Lung Neuroendocrine Tumor	p.R1736W	RNase_IIIb_other	MODERATE
+ACH-001949	MA-MEL-46	Skin	Melanoma	p.D1786N	RNase_IIIb_other	MODERATE
+ACH-000849	MDA-MB-468	Breast	Invasive Breast Carcinoma	p.I1744M	RNase_IIIb_other	MODERATE
+ACH-001415	UM-UC7	Bladder/Urinary Tract	Bladder Urothelial Carcinoma	p.I827M	missense_other	MODERATE
+ACH-001355	LAN-6	Peripheral Nervous System	Neuroblastoma	p.R746T	missense_other	MODERATE
+ACH-000587	NCI-H1975	Lung	Non-Small Cell Lung Cancer	p.I1127F	missense_other	MODERATE
+ACH-001516	HCSC-1	Cervix	Cervical Adenocarcinoma	p.I1127V	missense_other	MODERATE
+ACH-000993	JHUEM-7	Uterus	Endometrial Carcinoma	p.T778N	missense_other	MODERATE
+ACH-001081	HCC2998	Bowel	Colorectal Adenocarcinoma	p.K1099T	missense_other	MODERATE
+ACH-000989	SNU-175	Bowel	Colorectal Adenocarcinoma	p.P1086H	missense_other	MODERATE
+ACH-001518	HEC-116	Uterus	Endometrial Carcinoma	p.R1060H	missense_other	MODERATE
+ACH-000986	HT115	Bowel	Colorectal Adenocarcinoma	p.R1003Q	missense_other	MODERATE
+ACH-000988	MFE-319	Uterus	Endometrial Carcinoma	p.L785P	missense_other	MODERATE
+ACH-000682	SNU-1066	Head and Neck	Head and Neck Squamous Cell Carcinoma	p.D989N	missense_other	MODERATE
+ACH-000930	HCC1569	Breast	Invasive Breast Carcinoma	p.V687A	missense_other	MODERATE
+ACH-001970	MM253	Skin	Melanoma	p.P814S	missense_other	MODERATE
+ACH-001362	NCI-H1770	Lung	Non-Small Cell Lung Cancer	p.D871G	missense_other	MODERATE
+ACH-000313	KMRC-3	Kidney	Renal Cell Carcinoma	p.S1255I	missense_other	MODERATE
+ACH-001864	YSCCC	Biliary Tract	Intraductal Papillary Neoplasm of the Bile Duct	p.L586F	missense_other	MODERATE
+ACH-000946	HEC-265	Uterus	Endometrial Carcinoma	p.L226P	missense_other	MODERATE
+ACH-002238	GR-ST	Lymphoid	B-Cell Acute Lymphoblastic Leukemia	p.E218G	missense_other	MODERATE
+ACH-001669	TANOUE	Lymphoid	B-Cell Acute Lymphoblastic Leukemia	p.E218G	missense_other	MODERATE
+ACH-002170	NCI-H1688	Lung	Lung Neuroendocrine Tumor	p.L203W	missense_other	MODERATE
+ACH-001208	TK-10	Kidney	Renal Cell Carcinoma	p.N279Y	missense_other	MODERATE
+ACH-000579	UACC-257	Skin	Melanoma	p.Y1874H	missense_other	MODERATE
+ACH-002508	WM3211	Skin	Melanoma	p.V100L	missense_other	MODERATE
+ACH-000924	NCI-H2172	Lung	Non-Small Cell Lung Cancer	p.E1883G	missense_other	MODERATE
+ACH-000991	SNU-81	Bowel	Colorectal Adenocarcinoma	p.N161H	missense_other	MODERATE
+ACH-000971	HCT 116	Bowel	Colorectal Adenocarcinoma	p.V288I	missense_other	MODERATE
+ACH-000885	TOV-21G	Ovary/Fallopian Tube	Ovarian Epithelial Tumor	p.K371R	missense_other	MODERATE
+ACH-000983	KCL-22	Myeloid	Myeloproliferative Neoplasms	p.I582V	missense_other	MODERATE
+ACH-000974	SNG-M	Uterus	Endometrial Carcinoma	p.A553T	missense_other	MODERATE
+ACH-002026	HHUA	Uterus	Endometrial Carcinoma	p.A553T	missense_other	MODERATE
+ACH-001274	SW982	Soft Tissue	Synovial Sarcoma	p.R536C	missense_other	MODERATE
+ACH-002097	CP66-MEL	Skin	Melanoma	p.E502K	missense_other	MODERATE
+ACH-000997	HCT-15	Bowel	Colorectal Adenocarcinoma	p.E495K	missense_other	MODERATE
+ACH-001061	DLD-1	Bowel	Colorectal Adenocarcinoma	p.E495K	missense_other	MODERATE
+ACH-001127	MOLT-4	Lymphoid	T-Lymphoblastic Leukemia/Lymphoma	p.G483D	missense_other	MODERATE
+ACH-002147	K2	Skin	Melanoma	p.R450K	missense_other	MODERATE
+ACH-001525	HT-3	Cervix	Cervical Adenocarcinoma	p.N405H	missense_other	MODERATE
+ACH-000665	SK-MES-1	Lung	Non-Small Cell Lung Cancer	p.D1375N	missense_other	MODERATE
+ACH-001517	HEC-1	Uterus	Endometrial Carcinoma	p.Y1225H	missense_other	MODERATE
+ACH-002678	WILL-1	Lymphoid	Mature B-Cell Neoplasms	p.I209V	missense_other	MODERATE
+ACH-002802	NCC-MPNST3-X2-C1	Peripheral Nervous System	Nerve Sheath Tumor	p.R821L	missense_other	MODERATE
+ACH-002061	P2UR/K-562	Myeloid	Myeloproliferative Neoplasms	p.D893F	missense_other	MODERATE
+ACH-001990	NZM7	Skin	Melanoma	p.I932F	missense_other	MODERATE
+ACH-002010	MP41	Eye	Ocular Melanoma	p.N1118I	missense_other	MODERATE
+ACH-000954	HEC-1-A	Uterus	Endometrial Carcinoma	p.Y1225H	missense_other	MODERATE
+ACH-000941	HEC-1-B	Uterus	Endometrial Carcinoma	p.Y1225H	missense_other	MODERATE
+ACH-002074	Lu-143	Lung	Lung Neuroendocrine Tumor	p.D1233H	missense_other	MODERATE
+ACH-000733	NCI-H1838	Lung	Non-Small Cell Lung Cancer	p.V1211L	missense_other	MODERATE
+ACH-001046	COR-L26	Lung	Lung Neuroendocrine Tumor	p.V100I	missense_other	MODERATE
+ACH-000998	CW-2	Bowel	Colorectal Adenocarcinoma	p.P1377S	missense_other	MODERATE
+ACH-002237	ETK-1	Biliary Tract	Intraductal Papillary Neoplasm of the Bile Duct	p.M1407I	missense_other	MODERATE
+ACH-000994	HEC-59	Uterus	Endometrial Carcinoma	p.R1430M	missense_other	MODERATE
+ACH-000937	PF-382	Lymphoid	T-Lymphoblastic Leukemia/Lymphoma	p.Q1447K	missense_other	MODERATE
+ACH-002105	ES4	Bone	Ewing Sarcoma	p.M1492V	missense_other	MODERATE
+ACH-000762	YD-38	Head and Neck	Head and Neck Squamous Cell Carcinoma	p.L1571I	missense_other	MODERATE
+ACH-001408	UM-UC-14	Bladder/Urinary Tract	Urethral Cancer	p.K1595N	missense_other	MODERATE
+ACH-000808	HuH28	Biliary Tract	Intraductal Papillary Neoplasm of the Bile Duct	p.E1667K	missense_other	MODERATE
+ACH-001853	KMCH-1	Liver	Hepatocellular Carcinoma plus Intrahepatic Cholangiocarcinoma	p.S1868C	missense_other	MODERATE
+ACH-000995	JURKAT	Lymphoid	T-Lymphoblastic Leukemia/Lymphoma	p.V1882M	missense_other	MODERATE
+ACH-002347	CP66EBV	Normal	Non-Cancerous	p.G1575R	missense_other	MODERATE
